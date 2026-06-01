@@ -23,3 +23,6 @@ AI Powered Mock Interview Platform
 pip install -r requirements.txt
 
 streamlit run app.py
+## Demo Video
+
+https://drive.google.com/file/d/1OjXE7FIziWkimk-v8c2bJhNFlXF0DG5e/view?usp=sharing
